@@ -63,6 +63,18 @@ export const siteConfig = {
       merchantName: "Silu Panda (S.S. Services)",
       appsSupported: ["PhonePe", "Google Pay", "Paytm", "BHIM UPI", "Cash on Delivery"]
     },
+    social: {
+      facebook: {
+        label: "Facebook",
+        handle: "S.S. Services",
+        url: "https://www.facebook.com/profile.php?id=61597009985849"
+      },
+      instagram: {
+        label: "Instagram",
+        handle: "@ss_service_berhampur",
+        url: "https://www.instagram.com/ss_service_berhampur/"
+      }
+    },
     developerCredit: {
       text: "Designed and developed by",
       name: "GaneshSahu",

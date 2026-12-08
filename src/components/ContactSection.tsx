@@ -16,6 +16,7 @@ import {
   ShieldCheck
 } from 'lucide-react';
 import { siteConfig } from '../data/siteConfig';
+import { FacebookIcon, InstagramIcon } from './SocialIcons';
 
 export const ContactSection: React.FC = () => {
   const [selectedAppliance, setSelectedAppliance] = useState('Air Conditioner (AC)');
@@ -151,6 +152,60 @@ _Sent via S.S. Services Website_`;
                 <span className="text-xs font-semibold text-amber-600 dark:text-amber-400 group-hover:underline">
                   Send Email &rarr;
                 </span>
+              </a>
+
+              {/* Facebook Profile Card */}
+              <a
+                href={siteConfig.business.social.facebook.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Follow S.S. Services on Facebook"
+                className="p-4 rounded-2xl bg-white dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700/80 shadow-sm hover:border-[#1877F2] transition-all flex items-center justify-between gap-3 group"
+              >
+                <div className="flex items-center gap-3 min-w-0">
+                  <div className="w-10 h-10 rounded-xl bg-[#1877F2]/10 text-[#1877F2] dark:text-[#60a5fa] flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
+                    <FacebookIcon className="w-5 h-5" />
+                  </div>
+                  <div className="min-w-0">
+                    <div className="text-[10px] font-extrabold uppercase tracking-wider text-[#1877F2] dark:text-[#60a5fa]">
+                      {siteConfig.business.social.facebook.label}
+                    </div>
+                    <div className="text-xs sm:text-sm font-bold text-slate-900 dark:text-white truncate">
+                      {siteConfig.business.social.facebook.handle}
+                    </div>
+                    <span className="text-[11px] font-medium text-slate-500 dark:text-slate-400">
+                      Service updates &amp; posts
+                    </span>
+                  </div>
+                </div>
+                <ExternalLink className="w-4 h-4 text-slate-400 group-hover:text-[#1877F2] dark:group-hover:text-[#60a5fa] shrink-0 transition-colors" />
+              </a>
+
+              {/* Instagram Profile Card */}
+              <a
+                href={siteConfig.business.social.instagram.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Follow S.S. Services on Instagram"
+                className="p-4 rounded-2xl bg-white dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700/80 shadow-sm hover:border-[#E1306C] transition-all flex items-center justify-between gap-3 group"
+              >
+                <div className="flex items-center gap-3 min-w-0">
+                  <div className="w-10 h-10 rounded-xl bg-[#E1306C]/10 text-[#E1306C] dark:text-[#fb7185] flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
+                    <InstagramIcon className="w-5 h-5" />
+                  </div>
+                  <div className="min-w-0">
+                    <div className="text-[10px] font-extrabold uppercase tracking-wider text-[#E1306C] dark:text-[#fb7185]">
+                      {siteConfig.business.social.instagram.label}
+                    </div>
+                    <div className="text-xs sm:text-sm font-bold text-slate-900 dark:text-white truncate">
+                      {siteConfig.business.social.instagram.handle}
+                    </div>
+                    <span className="text-[11px] font-medium text-slate-500 dark:text-slate-400">
+                      Repair reels &amp; work showcase
+                    </span>
+                  </div>
+                </div>
+                <ExternalLink className="w-4 h-4 text-slate-400 group-hover:text-[#E1306C] dark:group-hover:text-[#fb7185] shrink-0 transition-colors" />
               </a>
 
             </div>

@@ -4,7 +4,7 @@ Official web application for **S.S. Services** (Lead Specialist: **Silu Panda**)
 
 ## Key Features
 
-- **Centralized Configuration (`src/data/siteConfig.ts`)**: Single source of truth for business contact details (`9040423413`, `silupanda16@gmail.com`), official brand logo (`/images/ssservicelogo.webp`), UPI payment details (`9040423413@ybl`, `/images/qrcode.webp`), services, brands, trust pillars, testimonials, and AEO FAQs.
+- **Centralized Configuration (`src/data/siteConfig.ts`)**: Single source of truth for business contact details (`9040423413`, `silupanda16@gmail.com`), official brand logo (`/images/ssservicelogo.webp`), official social media profiles (Facebook & Instagram `@ss_service_berhampur`), UPI payment details (`9040423413@ybl`, `/images/qrcode.webp`), services, brands, trust pillars, testimonials, and AEO FAQs.
 - **High-Performance WebP Asset Pipeline**: All hero, logo, workplace gallery, visiting card, and UPI QR code assets are optimized in `.webp` format with lazy loading and async decoding for near-instant page loads.
 - **On-Site Work & Workshop Gallery (`src/components/WorkplaceGallery.tsx`)**: Filterable portfolio of real repair work across Berhampur (`All Photos`, `AC Service`, `Fridge & Cooling`, `Washing Machine`, `Workshop & Diagnostics`), including refrigerator condenser replacement & gas-filling work near Indian Overseas Bank and AC servicing in the Railway Control Room.
 - **Official UPI QR Code & Payment Verification (`src/components/TrustSection.tsx` & `src/components/ContactSection.tsx`)**: Interactive UPI QR scan modal (`/images/qrcode.webp`), 1-click Copy UPI ID (`9040423413@ybl`), and WhatsApp receipt sharing.

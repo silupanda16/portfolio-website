@@ -1,6 +1,7 @@
 import React from 'react';
 import { X, Phone, MessageSquare, Award, MapPin, CheckCircle, ShieldCheck } from 'lucide-react';
 import { siteConfig } from '../data/siteConfig';
+import { FacebookIcon, InstagramIcon } from './SocialIcons';
 
 interface BrandLogoModalProps {
   isOpen: boolean;
@@ -127,6 +128,30 @@ export const BrandLogoModal: React.FC<BrandLogoModalProps> = ({ isOpen, onClose 
             >
               <MessageSquare className="w-3.5 h-3.5" />
               <span>WhatsApp</span>
+            </a>
+          </div>
+
+          {/* Social Links Row */}
+          <div className="pt-2 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-center gap-3">
+            <a
+              href={siteConfig.business.social.facebook.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Follow S.S. Services on Facebook"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 dark:bg-slate-800 hover:bg-[#1877F2]/10 text-slate-700 dark:text-slate-200 hover:text-[#1877F2] dark:hover:text-[#60a5fa] border border-slate-200 dark:border-slate-700 transition-colors"
+            >
+              <FacebookIcon className="w-3.5 h-3.5 text-[#1877F2] dark:text-[#60a5fa]" />
+              <span>{siteConfig.business.social.facebook.label}</span>
+            </a>
+            <a
+              href={siteConfig.business.social.instagram.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Follow S.S. Services on Instagram"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 dark:bg-slate-800 hover:bg-[#E1306C]/10 text-slate-700 dark:text-slate-200 hover:text-[#E1306C] dark:hover:text-[#fb7185] border border-slate-200 dark:border-slate-700 transition-colors"
+            >
+              <InstagramIcon className="w-3.5 h-3.5 text-[#E1306C] dark:text-[#fb7185]" />
+              <span>{siteConfig.business.social.instagram.handle}</span>
             </a>
           </div>
         </div>

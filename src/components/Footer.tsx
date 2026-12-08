@@ -2,6 +2,7 @@ import React from 'react';
 import { Phone, Mail, MapPin, ShieldCheck, ExternalLink } from 'lucide-react';
 import { siteConfig } from '../data/siteConfig';
 import { useLogoModal } from '../context/LogoModalContext';
+import { FacebookIcon, InstagramIcon } from './SocialIcons';
 
 export const Footer: React.FC = () => {
   const { openLogoModal } = useLogoModal();
@@ -48,6 +49,38 @@ export const Footer: React.FC = () => {
             <div className="flex items-center gap-2 text-xs font-semibold text-slate-700 dark:text-slate-300">
               <ShieldCheck className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
               <span>100% Genuine Spare Parts Guaranteed</span>
+            </div>
+
+            {/* Social Media Links */}
+            <div className="pt-1">
+              <p className="text-[11px] font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2">
+                Follow Us On Social Media
+              </p>
+              <div className="flex flex-wrap items-center gap-2.5">
+                <a
+                  href={siteConfig.business.social.facebook.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Visit S.S. Services on Facebook"
+                  className="inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-white dark:bg-slate-800/90 hover:bg-[#1877F2]/10 dark:hover:bg-[#1877F2]/15 border border-slate-200 dark:border-slate-700 hover:border-[#1877F2]/50 text-xs font-bold text-slate-800 dark:text-slate-200 hover:text-[#1877F2] dark:hover:text-[#60a5fa] transition-all shadow-sm group"
+                >
+                  <FacebookIcon className="w-4 h-4 text-[#1877F2] dark:text-[#60a5fa]" />
+                  <span>{siteConfig.business.social.facebook.label}</span>
+                  <ExternalLink className="w-3 h-3 opacity-60 group-hover:opacity-100 transition-opacity" />
+                </a>
+
+                <a
+                  href={siteConfig.business.social.instagram.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Visit S.S. Services on Instagram"
+                  className="inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-white dark:bg-slate-800/90 hover:bg-[#E1306C]/10 dark:hover:bg-[#E1306C]/15 border border-slate-200 dark:border-slate-700 hover:border-[#E1306C]/50 text-xs font-bold text-slate-800 dark:text-slate-200 hover:text-[#E1306C] dark:hover:text-[#fb7185] transition-all shadow-sm group"
+                >
+                  <InstagramIcon className="w-4 h-4 text-[#E1306C] dark:text-[#fb7185]" />
+                  <span>{siteConfig.business.social.instagram.handle}</span>
+                  <ExternalLink className="w-3 h-3 opacity-60 group-hover:opacity-100 transition-opacity" />
+                </a>
+              </div>
             </div>
           </div>
 

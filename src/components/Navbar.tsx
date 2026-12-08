@@ -3,6 +3,7 @@ import { Phone, Moon, Sun, Menu, X, Shield, MessageSquare } from 'lucide-react';
 import { useTheme } from '../context/ThemeContext';
 import { useLogoModal } from '../context/LogoModalContext';
 import { siteConfig } from '../data/siteConfig';
+import { FacebookIcon, InstagramIcon } from './SocialIcons';
 
 export const Navbar: React.FC = () => {
   const { theme, toggleTheme } = useTheme();
@@ -39,10 +40,32 @@ export const Navbar: React.FC = () => {
             <span className="hidden sm:inline">60-90 Min Response • AC, Fridge, Washing Machine & TV</span>
             <span className="sm:hidden">Fast In-Home Repair</span>
           </div>
-          <div className="flex items-center gap-4 text-xs font-medium">
+          <div className="flex items-center gap-3 sm:gap-4 text-xs font-medium">
             <span className="hidden md:flex items-center gap-1.5 text-slate-300">
               <Shield className="w-3.5 h-3.5 text-amber-400" /> 10+ Years Experience
             </span>
+            <div className="hidden sm:flex items-center gap-2 border-r border-slate-700 pr-3">
+              <a
+                href={siteConfig.business.social.facebook.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Follow S.S. Services on Facebook"
+                title="Facebook — S.S. Services"
+                className="text-slate-300 hover:text-[#60a5fa] transition-colors"
+              >
+                <FacebookIcon className="w-3.5 h-3.5" />
+              </a>
+              <a
+                href={siteConfig.business.social.instagram.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Follow S.S. Services on Instagram"
+                title="Instagram — @ss_service_berhampur"
+                className="text-slate-300 hover:text-[#fb7185] transition-colors"
+              >
+                <InstagramIcon className="w-3.5 h-3.5" />
+              </a>
+            </div>
             <a
               href={`tel:${siteConfig.business.primaryPhone}`}
               className="flex items-center gap-1 text-amber-400 hover:text-amber-300 font-bold transition-colors"
@@ -197,6 +220,29 @@ export const Navbar: React.FC = () => {
                 <MessageSquare className="w-4 h-4" />
                 <span>Book Service on WhatsApp</span>
               </a>
+
+              <div className="grid grid-cols-2 gap-2.5 pt-1">
+                <a
+                  href={siteConfig.business.social.facebook.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => setMobileMenuOpen(false)}
+                  className="flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl font-bold text-xs bg-slate-100 dark:bg-slate-800 text-[#1877F2] dark:text-[#60a5fa] border border-slate-200 dark:border-slate-700"
+                >
+                  <FacebookIcon className="w-4 h-4" />
+                  <span>{siteConfig.business.social.facebook.label}</span>
+                </a>
+                <a
+                  href={siteConfig.business.social.instagram.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => setMobileMenuOpen(false)}
+                  className="flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl font-bold text-xs bg-slate-100 dark:bg-slate-800 text-[#E1306C] dark:text-[#fb7185] border border-slate-200 dark:border-slate-700"
+                >
+                  <InstagramIcon className="w-4 h-4" />
+                  <span>{siteConfig.business.social.instagram.label}</span>
+                </a>
+              </div>
             </div>
           </div>
         )}
